@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1A1A"/>
+      <stop offset="100%" stop-color="#2D1810"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#EDE4D0"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <!-- Decree paper -->
+  <rect x="180" y="60" width="840" height="680" fill="url(#paper)" stroke="#D4AF37" stroke-width="8" rx="4" filter="url(#shadow)"/>
+  <rect x="200" y="80" width="800" height="640" fill="none" stroke="#8B0000" stroke-width="2" opacity="0.2"/>
+  <!-- Corner ornaments -->
+  <path d="M200,80 L240,80 L200,120 Z" fill="#D4AF37" opacity="0.6"/>
+  <path d="M1000,80 L960,80 L1000,120 Z" fill="#D4AF37" opacity="0.6"/>
+  <path d="M200,720 L240,720 L200,680 Z" fill="#D4AF37" opacity="0.6"/>
+  <path d="M1000,720 L960,720 L1000,680 Z" fill="#D4AF37" opacity="0.6"/>
+  <!-- Title -->
+  <text x="600" y="170" text-anchor="middle" fill="#8B0000" font-size="44" font-family="serif" font-weight="bold" letter-spacing="12">奉天承运</text>
+  <text x="600" y="230" text-anchor="middle" fill="#8B0000" font-size="36" font-family="serif" letter-spacing="8">紫禁城诏</text>
+  <line x1="320" y1="260" x2="880" y2="260" stroke="#8B0000" stroke-width="2" opacity="0.25"/>
+  <!-- Body -->
+  <text x="600" y="320" text-anchor="middle" fill="#333" font-size="24" font-family="serif" letter-spacing="4">热烈欢迎</text>
+  <text x="600" y="390" text-anchor="middle" fill="#8B0000" font-size="48" font-family="serif" font-weight="bold">【张三】</text>
+  <text x="600" y="450" text-anchor="middle" fill="#333" font-size="24" font-family="serif" letter-spacing="4">莅临紫禁城</text>
+  <text x="600" y="520" text-anchor="middle" fill="#555" font-size="20" font-family="serif">红墙黄瓦迎远客，</text>
+  <text x="600" y="555" text-anchor="middle" fill="#555" font-size="20" font-family="serif">紫禁城中又一春。</text>
+  <!-- Phone silhouette -->
+  <rect x="880" y="580" width="36" height="64" fill="#333" opacity="0.35" rx="6"/>
+  <rect x="886" y="588" width="24" height="48" fill="#555" opacity="0.3" rx="2"/>
+</svg>

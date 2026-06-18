@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI迎宾作诗大屏 · 海报</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #333;
+      font-family: 'Noto Sans SC', sans-serif;
+    }
+
+    .poster {
+      width: 1080px;
+      height: 1920px;
+      background: linear-gradient(180deg, #1A1A1A 0%, #2D1810 40%, #8B0000 100%);
+      color: #F5F0E6;
+      position: relative;
+      overflow: hidden;
+      padding: 60px 50px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .poster::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background:
+        radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(139, 0, 0, 0.15) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    .header {
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .badge {
+      display: inline-block;
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      padding: 8px 24px;
+      font-size: 14px;
+      letter-spacing: 0.3em;
+      color: #D4AF37;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 64px;
+      color: #D4AF37;
+      letter-spacing: 0.15em;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .subtitle {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 28px;
+      color: #F5F0E6;
+      opacity: 0.85;
+      letter-spacing: 0.1em;
+      margin-bottom: 50px;
+    }
+
+    .hero {
+      flex: 1;
+      position: relative;
+      z-index: 1;
+      border: 2px solid rgba(212, 175, 55, 0.3);
+      border-radius: 4px;
+      margin-bottom: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0, 0, 0, 0.3);
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    .hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 2px;
+    }
+
+    .scene-gallery {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 30px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .scene-gallery img {
+      flex: 1;
+      height: 120px;
+      object-fit: cover;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: 2px;
+    }
+
+    .screen-mock {
+      width: 90%;
+      aspect-ratio: 16/10;
+      background: linear-gradient(135deg, #1A1A1A, #2D1810);
+      border: 3px solid #D4AF37;
+      border-radius: 4px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .screen-title {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 36px;
+      color: #D4AF37;
+      letter-spacing: 0.3em;
+      margin-bottom: 20px;
+    }
+
+    .screen-count {
+      font-size: 18px;
+      color: #F5F0E6;
+      opacity: 0.7;
+      margin-bottom: 30px;
+    }
+
+    .screen-poem {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 22px;
+      color: #F5F0E6;
+      line-height: 2;
+      text-align: center;
+      opacity: 0.9;
+    }
+
+    .steps {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      position: relative;
+      z-index: 1;
+      margin-bottom: 40px;
+    }
+
+    .step {
+      flex: 1;
+      text-align: center;
+      padding: 24px 16px;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: 4px;
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    .step-num {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 32px;
+      color: #D4AF37;
+      margin-bottom: 8px;
+    }
+
+    .step-text {
+      font-size: 18px;
+      color: #F5F0E6;
+      opacity: 0.8;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      position: relative;
+      z-index: 1;
+    }
+
+    .qr-area {
+      width: 160px;
+      height: 160px;
+      border: 2px solid #D4AF37;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #D4AF37;
+      text-align: center;
+      padding: 10px;
+    }
+
+    .footer-info {
+      text-align: right;
+    }
+
+    .footer-info p {
+      font-size: 16px;
+      color: #F5F0E6;
+      opacity: 0.6;
+      margin-bottom: 6px;
+      letter-spacing: 0.1em;
+    }
+
+    .tagline {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 20px;
+      color: #D4AF37;
+      text-align: center;
+      margin-bottom: 30px;
+      letter-spacing: 0.15em;
+      position: relative;
+      z-index: 1;
+    }
+
+    @media print {
+      body { background: white; }
+      .poster { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="poster" id="poster">
+    <div class="header">
+      <div class="badge">抖音 AI 创变者计划 · 黑客松 2026</div>
+      <h1>AI迎宾作诗大屏</h1>
+      <p class="subtitle">让故宫，亲自欢迎每一位来访者。</p>
+    </div>
+
+    <div class="hero">
+      <img src="assets/scene-entrance.svg" alt="故宫入口大屏现场效果图" />
+    </div>
+
+    <div class="scene-gallery">
+      <img src="assets/scene-entrance.svg" alt="入口待机" />
+      <img src="assets/scene-interaction.svg" alt="游客互动" />
+      <img src="assets/scene-decree.svg" alt="诏书展示" />
+      <img src="assets/scene-farewell.svg" alt="出口送别" />
+      <img src="assets/scene-sharing.svg" alt="围观传播" />
+    </div>
+
+    <p class="tagline">「 AI 不是写诗工具，是紫禁城的声音 」</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">壹</div>
+        <div class="step-text">回答四问<br />开启宫门</div>
+      </div>
+      <div class="step">
+        <div class="step-num">贰</div>
+        <div class="step-text">仪式动画<br />通报来客</div>
+      </div>
+      <div class="step">
+        <div class="step-num">叁</div>
+        <div class="step-text">诏书颁赐<br />专属古诗</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="qr-area">
+        扫码体验<br />Demo
+      </div>
+      <div class="footer-info">
+        <p>故宫入口 · 出口大屏互动装置</p>
+        <p>入宫迎宾 · 离宫送别 · 众生碑铭记</p>
+        <p>2026.6 · 原点大厦</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 部署后替换二维码：可用 qrcode.js 或在线生成后替换 .qr-area 为 <img>
+  </script>
+</body>
+</html>

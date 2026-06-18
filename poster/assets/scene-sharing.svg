@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B0000"/>
+      <stop offset="100%" stop-color="#2D1810"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <!-- Screen -->
+  <rect x="250" y="120" width="500" height="400" fill="#1A1A1A" stroke="#D4AF37" stroke-width="4" rx="4"/>
+  <text x="500" y="220" text-anchor="middle" fill="#D4AF37" font-size="28" font-family="serif" letter-spacing="4">I)�</text>
+  <text x="500" y="280" text-anchor="middle" fill="#F5F0E6" font-size="18" font-family="serif" opacity="0.8">+���</text>
+  <text x="500" y="340" text-anchor="middle" fill="#F5F0E6" font-size="16" font-family="serif" opacity="0.7">N��4+��</text>
+  <!-- Phones raised -->
+  <rect x="820" y="300" width="28" height="50" fill="#222" opacity="0.6" rx="4" transform="rotate(-15 834 325)"/>
+  <rect x="870" y="280" width="28" height="50" fill="#222" opacity="0.55" rx="4" transform="rotate(10 884 305)"/>
+  <rect x="920" y="310" width="28" height="50" fill="#222" opacity="0.5" rx="4" transform="rotate(-8 934 335)"/>
+  <!-- Crowd -->
+  <ellipse cx="200" cy="650" rx="28" ry="55" fill="#1A1A1A" opacity="0.6"/>
+  <ellipse cx="350" cy="660" rx="26" ry="52" fill="#1A1A1A" opacity="0.55"/>
+  <ellipse cx="500" cy="655" rx="24" ry="50" fill="#1A1A1A" opacity="0.5"/>
+  <ellipse cx="650" cy="665" rx="26" ry="53" fill="#1A1A1A" opacity="0.55"/>
+  <ellipse cx="800" cy="650" rx="28" ry="55" fill="#1A1A1A" opacity="0.6"/>
+  <ellipse cx="950" cy="660" rx="24" ry="50" fill="#1A1A1A" opacity="0.5"/>
+  <ellipse cx="1100" cy="655" rx="26" ry="52" fill="#1A1A1A" opacity="0.55"/>
+  <!-- Caption -->
+  <text x="600" y="760" text-anchor="middle" fill="#D4AF37" font-size="18" font-family="serif" opacity="0.7" letter-spacing="4">)6�g� � >� �</text>
+</svg>
